@@ -1,0 +1,43 @@
+3
+a
+b
+c
+9
+S
+X
+Y
+T1
+T2
+N1
+N2
+N3
+N4
+28
+S T1 T2
+X T1 Y
+X b
+X T2 Y
+Y a
+Y T1 Y
+Y b
+Y T2 Y
+Y c
+T1 a
+T2 b
+T1 a
+T2 b
+T1 a
+T2 b
+T1 a
+T2 b
+T1 a
+T2 b
+T1 a
+T2 b
+S T1 N1
+N1 X T2
+S T1 N2
+N2 X N3
+N3 T2 X
+S T1 N4
+N4 T2 X
